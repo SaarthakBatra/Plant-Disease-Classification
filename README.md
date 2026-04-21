@@ -2,6 +2,7 @@
 
 > A cascaded deep learning system for multi-class plant disease detection, combining the spatial feature extraction of EfficientNetV2B3 with the global context modeling of Vision Transformer (ViT-Base) via a learned soft ensemble.
 
+Kaggle - https://www.kaggle.com/code/saarthakbatra/plant-disease-classification
 ---
 
 ## 📌 Table of Contents
